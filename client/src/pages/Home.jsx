@@ -130,7 +130,7 @@ const Home = () => {
                     </p>
                   </div>
                   <span className="rounded-lg bg-brand-green-light px-2.5 py-1 text-xs font-bold text-brand-green">
-                    Since 2006
+                    Since 2001
                   </span>
                 </div>
               </div>
@@ -171,7 +171,7 @@ const Home = () => {
               </h2>
               <p className="mt-4 text-base leading-relaxed text-ink-muted">
                 Kashif Brothers Packages (KBP) is a trusted corrugated carton
-                manufacturer based in Multan, Pakistan. Established in 2006, we
+                manufacturer based in Multan, Pakistan. Established in 2001, we
                 supply durable, reliable and eco-friendly packaging to fruit and
                 vegetable growers, food businesses, retailers and industrial
                 manufacturers.

@@ -10,7 +10,7 @@ export const COMPANY = {
   name: "Kashif Brothers Packages",
   shortName: "KBP",
   tagline: "Manufacturers of Quality Cartons",
-  established: "2006",
+  established: "2001",
   city: "Multan, Pakistan",
   mobileDisplay: "0300-8630640",
   mobileHref: "tel:03008630640",
@@ -101,7 +101,7 @@ export const SERVICES = [
 ];
 
 export const STATS = [
-  { value: "2006", label: "Established" },
+  { value: "2001", label: "Established" },
   { value: "20+", label: "Years of Experience" },
   { value: "3, 5 & 7", label: "Ply Corrugated Cartons" },
 ];
