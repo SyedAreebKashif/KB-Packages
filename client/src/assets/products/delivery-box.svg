@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280" fill="none">
+  <rect width="400" height="280" fill="#F6EFE6"/>
+  <rect x="254" y="42" width="96" height="96" rx="20" fill="#EAE0D0"/>
+  <ellipse cx="200" cy="232" rx="116" ry="14" fill="#DDD0BE"/>
+  <!-- RSC E-Commerce Shipping Box -->
+  <path d="M98 104L200 62L302 104L200 146L98 104Z" fill="#E4C8A2" stroke="#6E4F2C" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M98 104V198L200 232V146L98 104Z" fill="#C9A272" stroke="#6E4F2C" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M200 146V232L302 198V104L200 146Z" fill="#B28855" stroke="#6E4F2C" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Sealing Tape Strip -->
+  <path d="M138 87.5L240 129.5L262 120.5L160 78.5L138 87.5Z" fill="#8C6239" opacity="0.85"/>
+  <path d="M240 129.5V166L262 157V120.5L240 129.5Z" fill="#75502C" opacity="0.9"/>
+  <!-- Shipping Label -->
+  <path d="M118 134L160 151V178L118 161V134Z" fill="#FBF8F3" stroke="#6E4F2C" stroke-width="1.5"/>
+  <path d="M124 143L152 154" stroke="#0B5E1D" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M124 152L144 160" stroke="#9A7B56" stroke-width="2" stroke-linecap="round"/>
+</svg>

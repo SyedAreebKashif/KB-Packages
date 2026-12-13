@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280" fill="none">
+  <rect width="400" height="280" fill="#F6EFE6"/>
+  <circle cx="320" cy="54" r="46" fill="#E8DCCB"/>
+  <ellipse cx="200" cy="232" rx="118" ry="14" fill="#DDD0BE"/>
+  <!-- Ventilated Fruit Carton -->
+  <path d="M96 106L192 66L304 102L208 144L96 106Z" fill="#DFC39D" stroke="#6E4F2C" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M96 106V198L208 232V144L96 106Z" fill="#C9A272" stroke="#6E4F2C" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M208 144V232L304 190V102L208 144Z" fill="#B58B58" stroke="#6E4F2C" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Top Flaps Open Edge -->
+  <path d="M132 91L228 127" stroke="#8C673D" stroke-width="2" stroke-dasharray="5 4"/>
+  <!-- Ventilation Slots -->
+  <rect x="122" y="140" width="22" height="8" rx="4" transform="rotate(19 122 140)" fill="#6E4F2C"/>
+  <rect x="158" y="152" width="22" height="8" rx="4" transform="rotate(19 158 152)" fill="#6E4F2C"/>
+  <rect x="234" y="148" width="24" height="8" rx="4" transform="rotate(-23 234 148)" fill="#583E20"/>
+  <rect x="266" y="134" width="20" height="8" rx="4" transform="rotate(-23 266 134)" fill="#583E20"/>
+  <!-- Export Print Stamp -->
+  <rect x="126" y="172" width="52" height="18" rx="3" transform="rotate(18 126 172)" fill="#0B5E1D"/>
+  <path d="M236 184L280 164" stroke="#0B5E1D" stroke-width="3" stroke-linecap="round"/>
+  <path d="M236 196L266 182" stroke="#DC2626" stroke-width="3" stroke-linecap="round"/>
+</svg>

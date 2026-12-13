@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280" fill="none">
+  <rect width="400" height="280" fill="#F6EFE6"/>
+  <circle cx="96" cy="186" r="52" fill="#EAE0D0"/>
+  <ellipse cx="204" cy="224" rx="124" ry="12" fill="#DDD0BE"/>
+  <!-- Bottom Pizza Box -->
+  <path d="M84 156L200 112L320 148L204 194L84 156Z" fill="#DFC39D" stroke="#6E4F2C" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M84 156V184L204 222V194L84 156Z" fill="#C59D6D" stroke="#6E4F2C" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M204 194V222L320 176V148L204 194Z" fill="#AF8554" stroke="#6E4F2C" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Top Pizza Box (Stacked) -->
+  <path d="M92 122L204 80L316 114L204 158L92 122Z" fill="#EBD5B6" stroke="#6E4F2C" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M92 122V148L204 184V158L92 122Z" fill="#CEA777" stroke="#6E4F2C" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M204 158V184L316 140V114L204 158Z" fill="#B88E5B" stroke="#6E4F2C" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Red & Green Print Seal on Lid -->
+  <ellipse cx="204" cy="119" rx="34" ry="14" fill="#DC2626" opacity="0.9"/>
+  <ellipse cx="204" cy="119" rx="22" ry="8" fill="#F6EFE6"/>
+  <path d="M192 119H216" stroke="#0B5E1D" stroke-width="3" stroke-linecap="round"/>
+</svg>

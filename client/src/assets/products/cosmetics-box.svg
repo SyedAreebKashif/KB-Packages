@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280" fill="none">
+  <rect width="400" height="280" fill="#F6EFE6"/>
+  <circle cx="298" cy="178" r="56" fill="#EAE0D0"/>
+  <ellipse cx="200" cy="230" rx="108" ry="12" fill="#DDD0BE"/>
+  <!-- Tall Retail Cosmetics Carton -->
+  <path d="M126 78L192 54L254 74L188 98L126 78Z" fill="#FBF8F3" stroke="#5A4632" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M126 78V206L188 228V98L126 78Z" fill="#EDE3D4" stroke="#5A4632" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M188 98V228L254 202V74L188 98Z" fill="#DCCBB3" stroke="#5A4632" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Accent Printed Band -->
+  <path d="M126 156L188 178L254 152V172L188 198L126 176V156Z" fill="#0B5E1D"/>
+  <!-- Companion Small Carton -->
+  <path d="M222 142L264 126L300 138L258 154L222 142Z" fill="#FBF8F3" stroke="#5A4632" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M222 142V214L258 226V154L222 142Z" fill="#E6D8C5" stroke="#5A4632" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M258 154V226L300 210V138L258 154Z" fill="#D2BE9F" stroke="#5A4632" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="157" cy="126" r="10" fill="#DC2626"/>
+</svg>

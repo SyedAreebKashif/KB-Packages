@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280" fill="none">
+  <rect width="400" height="280" fill="#F6EFE6"/>
+  <!-- 3-Ply, 5-Ply, 7-Ply Corrugated Cross-Section Stack -->
+  <!-- 7-Ply Bottom Board -->
+  <rect x="64" y="174" width="272" height="10" rx="2" fill="#B58B58" stroke="#5E4223" stroke-width="1.5"/>
+  <path d="M68 190Q78 180 88 190T108 190T128 190T148 190T168 190T188 190T208 190T228 190T248 190T268 190T288 190T308 190T328 190" stroke="#7A5630" stroke-width="3" stroke-linecap="round"/>
+  <rect x="64" y="196" width="272" height="8" rx="2" fill="#C9A272" stroke="#5E4223" stroke-width="1.5"/>
+  <path d="M68 210Q78 200 88 210T108 210T128 210T148 210T168 210T188 210T208 210T228 210T248 210T268 210T288 210T308 210T328 210" stroke="#7A5630" stroke-width="3" stroke-linecap="round"/>
+  <rect x="64" y="216" width="272" height="8" rx="2" fill="#C9A272" stroke="#5E4223" stroke-width="1.5"/>
+  <path d="M68 230Q78 220 88 230T108 230T128 230T148 230T168 230T188 230T208 230T228 230T248 230T268 230T288 230T308 230T328 230" stroke="#7A5630" stroke-width="3" stroke-linecap="round"/>
+  <rect x="64" y="236" width="272" height="10" rx="2" fill="#B58B58" stroke="#5E4223" stroke-width="1.5"/>
+
+  <!-- 5-Ply Middle Board -->
+  <rect x="84" y="106" width="232" height="9" rx="2" fill="#CFA97B" stroke="#5E4223" stroke-width="1.5"/>
+  <path d="M88 121Q98 112 108 121T128 121T148 121T168 121T188 121T208 121T228 121T248 121T268 121T288 121T308 121" stroke="#7A5630" stroke-width="3" stroke-linecap="round"/>
+  <rect x="84" y="127" width="232" height="7" rx="2" fill="#DFC39D" stroke="#5E4223" stroke-width="1.5"/>
+  <path d="M88 140Q98 131 108 140T128 140T148 140T168 140T188 140T208 140T228 140T248 140T268 140T288 140T308 140" stroke="#7A5630" stroke-width="3" stroke-linecap="round"/>
+  <rect x="84" y="146" width="232" height="9" rx="2" fill="#CFA97B" stroke="#5E4223" stroke-width="1.5"/>
+
+  <!-- 3-Ply Top Board -->
+  <rect x="108" y="48" width="184" height="9" rx="2" fill="#DFC39D" stroke="#5E4223" stroke-width="1.5"/>
+  <path d="M112 63Q122 54 132 63T152 63T172 63T192 63T212 63T232 63T252 63T272 63T288 63" stroke="#0B5E1D" stroke-width="3" stroke-linecap="round"/>
+  <rect x="108" y="69" width="184" height="9" rx="2" fill="#DFC39D" stroke="#5E4223" stroke-width="1.5"/>
+
+  <!-- Labels -->
+  <rect x="36" y="54" width="52" height="22" rx="6" fill="#0B5E1D"/>
+  <text x="62" y="69" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="11" font-weight="700">3 PLY</text>
+  <rect x="24" y="120" width="52" height="22" rx="6" fill="#0B5E1D"/>
+  <text x="50" y="135" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="11" font-weight="700">5 PLY</text>
+  <rect x="8" y="198" width="50" height="22" rx="6" fill="#DC2626"/>
+  <text x="33" y="213" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="11" font-weight="700">7 PLY</text>
+</svg>
