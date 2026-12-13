@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import Testimonials from "../components/Testimonials";
-import machine from "../assets/machine.jpg";
+import productionLineImg from "../assets/corrugated-production.jpg";
+import heroCartonsBg from "../assets/hero-cartons-bg.jpg";
 import { COMPANY, PRODUCTS, STATS } from "../data/kbpData";
 
 const featuredProducts = PRODUCTS.slice(0, 4);
@@ -32,8 +33,20 @@ const Home = () => {
   return (
     <div>
       {/* Hero Section */}
-      <section className="bg-kraft-grid relative overflow-hidden border-b border-kraft-200">
-        <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 py-12 sm:px-6 sm:py-16 lg:grid-cols-12 lg:py-20">
+      <section className="relative overflow-hidden border-b border-kraft-200 bg-kraft-50">
+        <img
+          src={heroCartonsBg}
+          alt=""
+          width="1280"
+          height="720"
+          aria-hidden="true"
+          className="hero-bg-drift pointer-events-none absolute inset-0 h-full w-full object-cover opacity-20"
+        />
+        <div
+          className="pointer-events-none absolute inset-0 bg-gradient-to-br from-kraft-50/95 via-kraft-50/88 to-kraft-100/80"
+          aria-hidden="true"
+        />
+        <div className="relative mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 py-12 sm:px-6 sm:py-16 lg:grid-cols-12 lg:py-20">
           <div className="reveal-up lg:col-span-7">
             <span className="inline-flex items-center gap-2 rounded-full border border-brand-green/20 bg-brand-green-light px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider text-brand-green">
               <span className="h-2 w-2 rounded-full bg-brand-red" aria-hidden="true" />
@@ -103,11 +116,11 @@ const Home = () => {
               />
               <div className="overflow-hidden rounded-2xl border border-kraft-300 bg-white shadow-lg">
                 <img
-                  src={machine}
-                  alt="Corrugation machine at Kashif Brothers Packages factory in Multan"
-                  width="900"
-                  height="1116"
-                  className="aspect-[4/4.3] w-full object-cover"
+                  src={productionLineImg}
+                  alt="Corrugated carton manufacturing production line with kraft paper rolls"
+                  width="1152"
+                  height="864"
+                  className="aspect-[4/3] w-full object-cover"
                 />
                 <div className="flex items-center justify-between gap-4 border-t border-kraft-200 bg-white px-5 py-3.5">
                   <div>

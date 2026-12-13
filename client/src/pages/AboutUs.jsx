@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import Testimonials from "../components/Testimonials";
 import owner from "../assets/owner.jpg";
-import machine from "../assets/machine.jpg";
+import productionLineImg from "../assets/corrugated-production.jpg";
 import { COMPANY, SERVICES } from "../data/kbpData";
 
 const AboutUs = () => {
@@ -72,12 +72,12 @@ const AboutUs = () => {
           <div className="lg:col-span-5">
             <div className="overflow-hidden rounded-2xl border border-kraft-200 bg-white shadow-md">
               <img
-                src={machine}
-                alt="KBP corrugation plant in Multan"
-                width="900"
-                height="1116"
+                src={productionLineImg}
+                alt="Corrugated carton production line with kraft paper rolls"
+                width="1152"
+                height="864"
                 loading="lazy"
-                className="aspect-[4/4.4] w-full object-cover"
+                className="aspect-[4/3] w-full object-cover"
               />
             </div>
           </div>

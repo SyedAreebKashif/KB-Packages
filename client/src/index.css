@@ -60,74 +60,20 @@
   animation: fadeSlideUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
+@keyframes heroDrift {
+  0% {
+    transform: scale(1.02) translate3d(0, 0, 0);
   }
-
-  .reveal-up {
-    animation: none;
+  50% {
+    transform: scale(1.07) translate3d(-1%, -1%, 0);
   }
-}
-
-@theme {
-  --color-brand-green: #0b5e1d;
-  --color-brand-green-dark: #074214;
-  --color-brand-green-light: #e9f4eb;
-  --color-brand-red: #dc2626;
-  --color-brand-red-dark: #b91c1c;
-  --color-brand-navy: #0c1b6b;
-
-  --color-kraft-50: #fcf9f4;
-  --color-kraft-100: #f6efe6;
-  --color-kraft-200: #eadccb;
-  --color-kraft-300: #d7bfa1;
-  --color-kraft-600: #87633b;
-  --color-kraft-700: #6b4d2c;
-
-  --color-ink: #162019;
-  --color-ink-muted: #4b584f;
-
-  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
-  --font-display: "Outfit", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
-}
-
-@layer base {
-  html {
-    scroll-behavior: smooth;
-    font-family: var(--font-sans);
-  }
-
-  h1,
-  h2,
-  h3,
-  h4 {
-    font-family: var(--font-display);
+  100% {
+    transform: scale(1.02) translate3d(0, 0, 0);
   }
 }
 
-/* Subtle kraft flute pattern for industrial-premium section backgrounds */
-.bg-kraft-grid {
-  background-image:
-    radial-gradient(rgba(11, 94, 29, 0.06) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(234, 220, 203, 0.35), rgba(252, 249, 244, 0));
-  background-size: 24px 24px, 100% 100%;
-}
-
-/* Scroll reveal animation with reduced-motion safeguard */
-@keyframes fadeSlideUp {
-  from {
-    opacity: 0;
-    transform: translateY(14px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.reveal-up {
-  animation: fadeSlideUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+.hero-bg-drift {
+  animation: heroDrift 22s ease-in-out infinite;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -135,7 +81,8 @@
     scroll-behavior: auto;
   }
 
-  .reveal-up {
+  .reveal-up,
+  .hero-bg-drift {
     animation: none;
   }
 }
